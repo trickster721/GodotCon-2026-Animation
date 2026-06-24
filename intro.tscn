@@ -1,0 +1,398 @@
+[gd_scene format=3 uid="uid://koc0rg7vk5ql"]
+
+[ext_resource type="Script" uid="uid://b66an6c5ug83t" path="res://main.gd" id="1_dk2oa"]
+[ext_resource type="Texture2D" uid="uid://cn5mv0bgot370" path="res://image2.png" id="1_dpxxx"]
+[ext_resource type="Texture2D" uid="uid://uxtajldqsdcq" path="res://Star Riding Render copy.png" id="2_dk2oa"]
+[ext_resource type="Texture2D" uid="uid://cfx0djds7s32f" path="res://guy.png" id="3_7ufi4"]
+[ext_resource type="Texture2D" uid="uid://olfbjr60p04h" path="res://star.png" id="4_h0kys"]
+[ext_resource type="Texture2D" uid="uid://despqf6eypm1p" path="res://Godotcon Boston 2026 Logo Transparent.png" id="5_d0rr7"]
+[ext_resource type="AudioStream" uid="uid://obw2rb6asi7s" path="res://Highway Near Waterfront.mp3" id="6_wby50"]
+[ext_resource type="AudioStream" uid="uid://c1fplatmu6pbq" path="res://Swoosh.mp3" id="7_xsd0a"]
+[ext_resource type="Texture2D" uid="uid://cpyph1cb4goai" path="res://icon.svg" id="8_smii7"]
+
+[sub_resource type="Animation" id="Animation_dmx7j"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Black:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Guy:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(954.00006, 1382)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("StarRidingRenderCopy:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2294, -360)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Star:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1014, -391.99994)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("AudioAmb:volume_db")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Star:rotation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Label:position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(498, 228)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Label2:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(639, 394)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Star/GodotconBoston2026LogoTransparent:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("CPUParticles2D:emitting")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_pwhnr"]
+resource_name = "intro"
+length = 6.0
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Star:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.7, 2.2),
+"transitions": PackedFloat32Array(1, 2, 1),
+"update": 0,
+"values": [Vector2(1014, -391.99994), Vector2(1014, -391.99994), Vector2(1014, 349.99994)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("StarRidingRenderCopy:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(2294, -360), Vector2(2294, -360), Vector2(198, 1459)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Guy:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.4, 1.9),
+"transitions": PackedFloat32Array(1, 0.48296815, 1),
+"update": 0,
+"values": [Vector2(239.00006, 1382), Vector2(239.00006, 1382), Vector2(968.00006, 818.99994)]
+}
+tracks/3/type = "audio"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("AudioAmb")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.32027656,
+"stream": ExtResource("6_wby50")
+}],
+"times": PackedFloat32Array(0)
+}
+tracks/3/use_blend = true
+tracks/4/type = "audio"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("AudioSwoosh")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("7_xsd0a")
+}],
+"times": PackedFloat32Array(0.6)
+}
+tracks/4/use_blend = true
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Black:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.33333334, 4.7, 5),
+"transitions": PackedFloat32Array(2.070531, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("AudioAmb:volume_db")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.3, 4.6, 5),
+"transitions": PackedFloat32Array(0.51763296, 1, 0.5946043, 1),
+"update": 0,
+"values": [-80.0, 0.0, 0.0, 0.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Star:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 1.7, 2.2),
+"transitions": PackedFloat32Array(1, 2, 1),
+"update": 0,
+"values": [3.1415927, 3.141592653589793, 0.0]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Label:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0, 3.2, 3.6),
+"transitions": PackedFloat32Array(1, 0.5, 1),
+"update": 0,
+"values": [Vector2(-1500, 228), Vector2(-1500, 228), Vector2(498, 228)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Label2:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0, 3.2, 3.6),
+"transitions": PackedFloat32Array(1, 0.5, 1),
+"update": 0,
+"values": [Vector2(2500, 394), Vector2(2500, 394), Vector2(639, 394)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("Star/GodotconBoston2026LogoTransparent:visible")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 3.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/11/type = "method"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath(".")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(6),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"quit"
+}]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("CPUParticles2D:emitting")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0, 1.9),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_h770g"]
+_data = {
+&"RESET": SubResource("Animation_dmx7j"),
+&"intro": SubResource("Animation_pwhnr")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_5wron"]
+font_size = 128
+font_color = Color(0.117212355, 0.14486825, 0.1447514, 1)
+outline_size = 10
+outline_color = Color(0.84, 0.84, 0.84, 1)
+shadow_size = 0
+shadow_color = Color(0.7827901, 0.5084458, 0.5046518, 0.65882355)
+shadow_offset = Vector2(7, 7)
+
+[node name="Node2D" type="Node2D" unique_id=1299788487]
+script = ExtResource("1_dk2oa")
+
+[node name="Image2" type="Sprite2D" parent="." unique_id=115014744]
+position = Vector2(960, 540)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_dpxxx")
+
+[node name="StarRidingRenderCopy" type="Sprite2D" parent="." unique_id=1772776846]
+position = Vector2(2294, -360)
+scale = Vector2(0.7144, 0.7144)
+texture = ExtResource("2_dk2oa")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1421930686]
+modulate = Color(1, 1, 1, 0.47843137)
+position = Vector2(1016, 367)
+texture = ExtResource("4_h0kys")
+lifetime = 0.87
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 500.0
+initial_velocity_max = 500.0
+scale_amount_min = 0.05
+scale_amount_max = 0.1
+
+[node name="Guy" type="Sprite2D" parent="." unique_id=1152260778]
+position = Vector2(954.00006, 1382)
+scale = Vector2(0.47099283, 0.47099286)
+texture = ExtResource("3_7ufi4")
+
+[node name="Star" type="Sprite2D" parent="." unique_id=575394964]
+position = Vector2(1014, -391.99994)
+scale = Vector2(0.75783974, 0.75783974)
+texture = ExtResource("4_h0kys")
+
+[node name="GodotconBoston2026LogoTransparent" type="Sprite2D" parent="Star" unique_id=965850359]
+position = Vector2(-30.349487, 69.9357)
+scale = Vector2(0.5735839, 0.5735839)
+texture = ExtResource("5_d0rr7")
+
+[node name="AudioAmb" type="AudioStreamPlayer" parent="." unique_id=300699243]
+
+[node name="AudioSwoosh" type="AudioStreamPlayer" parent="." unique_id=1604084970]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=679239500]
+libraries/ = SubResource("AnimationLibrary_h770g")
+autoplay = &"intro"
+
+[node name="Label" type="Label" parent="." unique_id=929562195]
+offset_left = 498.0
+offset_top = 228.0
+offset_right = 1485.0002
+offset_bottom = 403.0
+text = "Making Games"
+label_settings = SubResource("LabelSettings_5wron")
+uppercase = true
+
+[node name="Label2" type="RichTextLabel" parent="." unique_id=1848561074]
+offset_left = 639.0
+offset_top = 394.0
+offset_right = 1446.0015
+offset_bottom = 569.0
+theme_override_colors/default_color = Color(0.11441687, 0.1251387, 0.11721637, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 0.58431375)
+theme_override_colors/font_shadow_color = Color(0.68, 0.2176, 0.2176, 0.15686275)
+theme_override_constants/shadow_offset_x = 7
+theme_override_constants/shadow_offset_y = 7
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/normal_font_size = 81
+theme_override_font_sizes/italics_font_size = 109
+bbcode_enabled = true
+text = "[i]Some Person[/i]
+"
+
+[node name="Black" type="Sprite2D" parent="." unique_id=2146849083]
+modulate = Color(0, 0, 0, 1)
+position = Vector2(1029, 572)
+scale = Vector2(17.835938, 11.6171875)
+texture = ExtResource("8_smii7")

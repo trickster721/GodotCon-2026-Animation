@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://obw2rb6asi7s"
+path="res://.godot/imported/Highway Near Waterfront.mp3-b07751751e218382e51dda1fa3a968e1.mp3str"
+
+[deps]
+
+source_file="res://Highway Near Waterfront.mp3"
+dest_files=["res://.godot/imported/Highway Near Waterfront.mp3-b07751751e218382e51dda1fa3a968e1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
